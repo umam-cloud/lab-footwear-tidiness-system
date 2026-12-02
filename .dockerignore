@@ -1,0 +1,13 @@
+.git
+.gitignore
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.ipynb
+.ipynb_checkpoints/
+run_web.bat
+README.md
+dataset_fitur_sandal_14fitur.csv
+.vscode/
+.idea/

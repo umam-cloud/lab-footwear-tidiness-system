@@ -1,0 +1,11 @@
+services:
+  kerapian-lab:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: kerapian-lab-app
+    ports:
+      - "8090:8090"
+    environment:
+      - PORT=8090
+    restart: unless-stopped
